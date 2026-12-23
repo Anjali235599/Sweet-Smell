@@ -1,0 +1,696 @@
+{
+ "data": [
+  {
+   "code": "praline",
+   "name": "Petal Praline",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#4a0f22",
+   "dotColour": "#e2557a",
+   "family": "Floral gourmand",
+   "description": "Opens with berries and milk, turns to tuberose and ice cream, and settles into warm vanilla and cocoa.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Berries, ambrette, milk"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Ice cream, tuberose"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Vanilla, musk, tonka, cocoa"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "praline.jpg"
+   }
+  },
+  {
+   "code": "citrus",
+   "name": "Citrus Grove",
+   "productType": "Eau de parfum",
+   "size": "50 ml",
+   "audience": "Unisex",
+   "price": 599,
+   "pageColour": "#4d350b",
+   "dotColour": "#f3d964",
+   "family": "Citrus woody",
+   "description": "Fresh orange and green tea over a calm, woody amber. Easy to wear all day.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Green tea, orange"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Musk, white lotus"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Amber, guaiac wood"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "citrus.jpg"
+   }
+  },
+  {
+   "code": "oud",
+   "name": "Midnight Oud",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#38190f",
+   "dotColour": "#b9714a",
+   "family": "Oud woody",
+   "description": "Saffron and rose lead into deep oud and patchouli. Made for evenings.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Cashmere, rose, saffron"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Oud, patchouli, sugar"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Musk, ambergris, moss"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "oud.jpg"
+   }
+  },
+  {
+   "code": "nectar",
+   "name": "Island Nectar",
+   "productType": "Eau de parfum",
+   "size": "50 ml",
+   "audience": "Unisex",
+   "price": 599,
+   "pageColour": "#0c3a44",
+   "dotColour": "#7fd0cf",
+   "family": "Tropical sweet",
+   "description": "Sweet tropical fruit with white flowers and a soft sugar finish.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Sweet tropical fruit"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Jasmine, lily of the valley"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Musk, sugar"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "nectar.jpg"
+   }
+  },
+  {
+   "code": "sugar",
+   "name": "Sugar Dusk",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#35194a",
+   "dotColour": "#c9a0dc",
+   "family": "Sweet gourmand",
+   "description": "Lemon and sweet almond, light white flowers, then a sugary tonka base.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Lemon, freesia, sweet almond"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Lily of the valley, jasmine, cedarwood"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Musk, tonka, sugar"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "sugar.jpg"
+   }
+  },
+  {
+   "code": "amber",
+   "name": "Amber Orchard",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#5a1f10",
+   "dotColour": "#f08a4b",
+   "family": "Fruity amber",
+   "description": "Passionfruit and raspberry warmed by amber, caramel and suede.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Cardamom, passionfruit, raspberry"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Amber, cashmere, rose"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Caramel, musk, patchouli, suede"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "amber.jpg"
+   }
+  },
+  {
+   "code": "toast",
+   "name": "Toasted Wood",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#38190f",
+   "dotColour": "#b9714a",
+   "family": "Woody gourmand",
+   "description": "Dark chocolate and coffee over milk, cinnamon and creamy wood.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Black chocolate, coffee, coconut flakes"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Milk, cinnamon, oak, brown sugar"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Vanilla cream, vetiver, sandalwood"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "toast.jpg"
+   }
+  },
+  {
+   "code": "musk",
+   "name": "Velvet Musk",
+   "productType": "Eau de toilette",
+   "size": "100 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#35194a",
+   "dotColour": "#c9a0dc",
+   "family": "Musky woody",
+   "description": "A rich blend that starts bright, turns spicy and floral, and ends in smooth wood and musk.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Bergamot, raspberry, lavender, lime"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Violet, black pepper, cardamom, rose, clove, coconut, orange blossom, pink pepper"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Patchouli, sandalwood, vanilla, cedar, guaiac, labdanum, oakmoss, caramel, amyris, cypriol, musk, cashmere, oud"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "musk.jpg"
+   }
+  },
+  {
+   "code": "cedar",
+   "name": "Bamboo Blossom",
+   "productType": "Eau de parfum",
+   "size": "100 ml",
+   "audience": "Men",
+   "price": 1495,
+   "pageColour": "#0c3a44",
+   "dotColour": "#7fd0cf",
+   "family": "Fruity woody",
+   "description": "Crisp green notes and citrus zest, softened by cherry blossom.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Green notes, citrus zest"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Cherry blossom, soft florals"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "cedar.jpg"
+   }
+  },
+  {
+   "code": "powder",
+   "name": "Powder Puff",
+   "productType": "Eau de parfum",
+   "size": "50 ml",
+   "audience": "Unisex",
+   "price": 599,
+   "pageColour": "#4a0f22",
+   "dotColour": "#e2557a",
+   "family": "Powdery gourmand",
+   "description": "Milk cream and violet with a touch of leather, resting on soft woods.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Cardamom, milk cream"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Cypriol, leather, violet"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Guaiac wood, sandalwood, white musk"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "powder.jpg"
+   }
+  },
+  {
+   "code": "blossom",
+   "name": "Candy Blossom",
+   "productType": "Eau de parfum",
+   "size": "50 ml",
+   "audience": "Unisex",
+   "price": 599,
+   "pageColour": "#4a0f22",
+   "dotColour": "#e2557a",
+   "family": "Floral fruity",
+   "description": "A basket of bright fruit, then rose and jasmine on a vanilla base.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Pineapple, orange, peach, apple"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Rose, lily of the valley, jasmine"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Vanilla, sandalwood, patchouli, musk"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "blossom.jpg"
+   }
+  },
+  {
+   "code": "spice",
+   "name": "Spice Market",
+   "productType": "Eau de parfum",
+   "size": "30 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#5a1f10",
+   "dotColour": "#f08a4b",
+   "family": "Spicy aromatic",
+   "description": "Clean citrus and fresh air, then lavender, sage and warm spice.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Bergamot, lemon, fresh air"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Lavender, sage, spices"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Ambergris, cedarwood, musk"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "spice.jpg"
+   }
+  },
+  {
+   "code": "toffee",
+   "name": "Berry Toffee",
+   "productType": "Eau de parfum",
+   "size": "30 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#35194a",
+   "dotColour": "#c9a0dc",
+   "family": "Fruity gourmand",
+   "description": "Blackcurrant and citrus on a sweet dessert heart with dry amber.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Mandarin, lemon, orange, blackcurrant"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Cedarwood, sweet dessert accord"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Moss, musk, dry amber"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "toffee.jpg"
+   }
+  },
+  {
+   "code": "clove",
+   "name": "Tobacco Spice",
+   "productType": "Eau de parfum",
+   "size": "30 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#38190f",
+   "dotColour": "#b9714a",
+   "family": "Tobacco spicy",
+   "description": "Cinnamon and tobacco with incense, ending in vanilla and oud.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Cinnamon, pepperwood, vetiver"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Osmanthus, tobacco, labdanum, incense"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Vanilla, cedar, patchouli, oud, musk"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "clove.jpg"
+   }
+  },
+  {
+   "code": "jam",
+   "name": "Jam Tart",
+   "productType": "Eau de parfum",
+   "size": "30 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#5a1f10",
+   "dotColour": "#f08a4b",
+   "family": "Fruity gourmand",
+   "description": "Strawberry and nectarine, orange blossom, and a marshmallow finish.",
+   "details": [
+    {
+     "label": "Top notes, at first spray",
+     "text": "Lemon, nectarine, apple, strawberry"
+    },
+    {
+     "label": "Heart notes, as it settles",
+     "text": "Freesia, orange blossom, coconut"
+    },
+    {
+     "label": "Base notes, what stays",
+     "text": "Marshmallow, vanilla, musk, amber"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "jam.jpg"
+   }
+  },
+  {
+   "code": "sparkle",
+   "name": "Morning Sparkle",
+   "productType": "Body mist",
+   "size": "75 ml",
+   "audience": "Women",
+   "price": 399,
+   "pageColour": "#4d350b",
+   "dotColour": "#f3d964",
+   "family": "Fresh tropical",
+   "description": "A fresh, uplifting tropical mist for daytime.",
+   "details": [
+    {
+     "label": "Scent",
+     "text": "Fresh and tropical"
+    },
+    {
+     "label": "Best for",
+     "text": "Workdays and days out"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "sparkle.jpg"
+   }
+  },
+  {
+   "code": "moon",
+   "name": "Moon Cream",
+   "productType": "Body mist",
+   "size": "75 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#0c3a44",
+   "dotColour": "#7fd0cf",
+   "family": "Sweet creamy",
+   "description": "A sweet, creamy and comforting mist that is easy to carry.",
+   "details": [
+    {
+     "label": "Scent",
+     "text": "Sweet and creamy"
+    },
+    {
+     "label": "Best for",
+     "text": "Mornings and casual days"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "moon.jpg"
+   }
+  },
+  {
+   "code": "soft",
+   "name": "Soft Plum",
+   "productType": "Body mist",
+   "size": "75 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#35194a",
+   "dotColour": "#c9a0dc",
+   "family": "Fruity woody",
+   "description": "Lively fruit balanced by deeper woody notes.",
+   "details": [
+    {
+     "label": "Scent",
+     "text": "Fruit and wood"
+    },
+    {
+     "label": "Best for",
+     "text": "Evenings"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "soft.jpg"
+   }
+  },
+  {
+   "code": "her",
+   "name": "For Her Trio",
+   "productType": "Gift set",
+   "size": "3 x 30 ml",
+   "audience": "Women",
+   "price": 1299,
+   "pageColour": "#4a0f22",
+   "dotColour": "#e2557a",
+   "family": "Floral, fruity and sweet",
+   "description": "Three eau de parfums for three moods, in one gift box.",
+   "details": [
+    {
+     "label": "First bottle",
+     "text": "Rose and apricot"
+    },
+    {
+     "label": "Second bottle",
+     "text": "Vanilla and blackcurrant"
+    },
+    {
+     "label": "Third bottle",
+     "text": "Cashmere and praline"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "her.jpg"
+   }
+  },
+  {
+   "code": "vanilla",
+   "name": "Vanilla Trio",
+   "productType": "Gift set",
+   "size": "3 x 30 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#4d350b",
+   "dotColour": "#f3d964",
+   "family": "Vanilla",
+   "description": "Vanilla three ways, from light and creamy to deep and toasted.",
+   "details": [
+    {
+     "label": "First bottle",
+     "text": "Light, creamy vanilla"
+    },
+    {
+     "label": "Second bottle",
+     "text": "Smooth, warm vanilla"
+    },
+    {
+     "label": "Third bottle",
+     "text": "Rich, toasted vanilla"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "vanilla.jpg"
+   }
+  },
+  {
+   "code": "cocoa",
+   "name": "Cocoa Trio",
+   "productType": "Gift set",
+   "size": "3 x 30 ml",
+   "audience": "Unisex",
+   "price": 1299,
+   "pageColour": "#38190f",
+   "dotColour": "#b9714a",
+   "family": "Dessert gourmand",
+   "description": "Three dessert-like perfumes for anyone with a sweet tooth.",
+   "details": [
+    {
+     "label": "First bottle",
+     "text": "Creamy mocha"
+    },
+    {
+     "label": "Second bottle",
+     "text": "Rich caramel"
+    },
+    {
+     "label": "Third bottle",
+     "text": "Deep cocoa"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "cocoa.jpg"
+   }
+  },
+  {
+   "code": "boxw",
+   "name": "Discovery Box, Women",
+   "productType": "Discovery box",
+   "size": "6 x 5 ml",
+   "audience": "Women",
+   "price": 399,
+   "pageColour": "#4a0f22",
+   "dotColour": "#e2557a",
+   "family": "Mixed",
+   "description": "Six small eau de parfum sprays to help you find your favourite.",
+   "details": [
+    {
+     "label": "You get",
+     "text": "Six 5 ml sprays"
+    },
+    {
+     "label": "Scents include",
+     "text": "Rose and apricot, vanilla and blackcurrant, and four more"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "boxw.jpg"
+   }
+  },
+  {
+   "code": "boxm",
+   "name": "Discovery Box, Men",
+   "productType": "Discovery box",
+   "size": "6 x 5 ml",
+   "audience": "Men",
+   "price": 399,
+   "pageColour": "#0c3a44",
+   "dotColour": "#7fd0cf",
+   "family": "Mixed",
+   "description": "Six small eau de parfum sprays, from fresh herbs to leather.",
+   "details": [
+    {
+     "label": "You get",
+     "text": "Six 5 ml sprays"
+    },
+    {
+     "label": "Scents include",
+     "text": "Bergamot and oakmoss, leather and tonka, sage and rosemary, and three more"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "boxm.jpg"
+   }
+  },
+  {
+   "code": "boxs",
+   "name": "Discovery Box, Surprise",
+   "productType": "Discovery box",
+   "size": "6 x 5 ml",
+   "audience": "Unisex",
+   "price": 399,
+   "pageColour": "#5a1f10",
+   "dotColour": "#f08a4b",
+   "family": "Mixed",
+   "description": "Six small eau de parfum sprays, from crisp apple to deep oud.",
+   "details": [
+    {
+     "label": "You get",
+     "text": "Six 5 ml sprays"
+    },
+    {
+     "label": "Scents include",
+     "text": "Apple, vanilla, oud amber, oud wood, and two more"
+    }
+   ],
+   "inStock": true,
+   "photo": {
+    "url": "boxs.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweet Smell perfumes</title>
+<meta name="description" content="Sweet Smell perfumes, body mists, gift sets and discovery boxes for women, men and everyone.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<a class="skip" href="#main" data-act="skip">Skip to content</a>
+<p class="notice">Demo project. No real orders are placed.</p>
+<header class="top">
+  <div class="wrap bar">
+    <button class="icon burger" type="button" data-act="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="logo" href="#/">Sweet Smell</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop all</a>
+      <a href="#/shop?who=Women">Women</a>
+      <a href="#/shop?who=Men">Men</a>
+      <a href="#/shop?type=Body mist">Body mists</a>
+      <a href="#/shop?type=Gift set">Gifting</a>
+      <a href="#/page/contact">Contact us</a>
+    </nav>
+    <form class="search" role="search" data-form="search">
+      <label class="hide" for="q">Search perfumes</label>
+      <input id="q" name="q" type="search" placeholder="Search your perfume" autocomplete="off">
+      <button class="icon" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg></button>
+    </form>
+    <button class="icon cart-button" type="button" data-act="cart" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4zM8.500 8V6a3.500 3.500 0 0 1 7 0v2"/></svg><span class="hide">Cart, items: </span><span id="count">0</span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"><p class="wrap empty">Loading the shop</p></main>
+<footer id="footer"></footer>
+<dialog id="cart" aria-labelledby="cart-title"></dialog>
+<p id="say" class="hide" role="status"></p>
+<script src="shop.js"></script>
+</body>
+</html>
